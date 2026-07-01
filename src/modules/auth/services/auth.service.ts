@@ -22,6 +22,7 @@ export class AuthService {
 
       return {message : "user created successfully"}
     } catch (error) {
+      console.log({error})
       return error;
     }
   }
